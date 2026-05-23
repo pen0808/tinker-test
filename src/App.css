@@ -1,0 +1,214 @@
+.app {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.title {
+  font-size: 1.75rem;
+  text-align: center;
+  margin-bottom: 0.25rem;
+  background: linear-gradient(135deg, #38bdf8, #818cf8);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-weight: 600;
+}
+
+.subtitle {
+  text-align: center;
+  font-size: 0.85rem;
+  color: #888;
+  margin-bottom: 1.5rem;
+  font-style: italic;
+}
+
+.form {
+  background: #1a1a2e;
+  border-radius: 12px;
+  padding: 1.25rem;
+  margin-bottom: 2rem;
+  border: 1px solid #2a2a3e;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.field {
+  width: 100%;
+  background: #16162a;
+  border: 1px solid #2a2a3e;
+  border-radius: 8px;
+  color: #e0e0e0;
+  font-family: inherit;
+  font-size: 0.95rem;
+  padding: 0.75rem;
+  outline: none;
+  transition: border-color 0.2s;
+  box-sizing: border-box;
+}
+
+.field:focus {
+  border-color: #818cf8;
+}
+
+.field::placeholder {
+  color: #555;
+}
+
+.letter-input {
+  min-height: 120px;
+  resize: vertical;
+}
+
+input[type="datetime-local"] {
+  color-scheme: dark;
+}
+
+.btn {
+  background: linear-gradient(135deg, #38bdf8, #818cf8);
+  border: none;
+  color: #fff;
+  font-weight: 600;
+  font-size: 0.9rem;
+  padding: 0.6rem 1.5rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: opacity 0.2s, transform 0.1s;
+  align-self: flex-end;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
+.btn:active {
+  transform: scale(0.97);
+}
+
+.btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.feed {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.card {
+  background: #1a1a2e;
+  border: 1px solid #2a2a3e;
+  border-radius: 10px;
+  padding: 1rem 1.25rem;
+  animation: fadeIn 0.4s ease-out;
+}
+
+.card.unlocked {
+  border-color: #38bdf866;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.card-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+.card-to {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #818cf8;
+}
+
+.del {
+  background: none;
+  border: none;
+  color: #555;
+  font-size: 1rem;
+  cursor: pointer;
+  padding: 0.25rem;
+  line-height: 1;
+  border-radius: 4px;
+  transition: color 0.2s, background 0.2s;
+}
+
+.del:hover {
+  color: #ef4444;
+  background: rgba(239, 68, 68, 0.1);
+}
+
+.card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.card-content {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  word-wrap: break-word;
+  margin: 0;
+  color: #e0e0e0;
+}
+
+.reveal {
+  animation: revealIn 0.6s ease-out;
+}
+
+@keyframes revealIn {
+  from {
+    opacity: 0;
+    filter: blur(4px);
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    filter: blur(0);
+    transform: translateY(0);
+  }
+}
+
+.lock-icon {
+  font-size: 1.5rem;
+  text-align: center;
+  margin: 0.25rem 0;
+}
+
+.countdown {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #38bdf8;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+.card-date {
+  font-size: 0.75rem;
+  color: #666;
+}
+
+.card-hint {
+  font-size: 0.75rem;
+  color: #555;
+  text-align: center;
+}
+
+.empty {
+  text-align: center;
+  color: #555;
+  padding: 3rem 1rem;
+  font-style: italic;
+}
